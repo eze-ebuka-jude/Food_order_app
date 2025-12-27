@@ -1,0 +1,61 @@
+[
+  {
+    "items": [
+      { "id": "m3", "name": "Caesar Salad", "price": "7.99", "quantity": 4 },
+      {
+        "id": "m2",
+        "name": "Margherita Pizza",
+        "price": "12.99",
+        "quantity": 3
+      },
+      { "id": "m1", "name": "Mac & Cheese", "price": "8.99", "quantity": 2 }
+    ],
+    "customer": {
+      "name": "Eze Ebuka jude",
+      "email": "ebukajudee302@gmail.com",
+      "street": "8 Goloba street Isolo",
+      "postal_code": "100001",
+      "city": "Lagos"
+    },
+    "id": "306.751221735186"
+  },
+  {
+    "items": [
+      { "id": "m3", "name": "Caesar Salad", "price": "7.99", "quantity": 4 },
+      {
+        "id": "m2",
+        "name": "Margherita Pizza",
+        "price": "12.99",
+        "quantity": 3
+      },
+      { "id": "m1", "name": "Mac & Cheese", "price": "8.99", "quantity": 2 }
+    ],
+    "customer": {
+      "name": "Eze Ebuka jude",
+      "email": "ebukajudee302@gmail.com",
+      "street": "8 Goloba street Isolo",
+      "postal_code": "100001",
+      "city": "Lagos"
+    },
+    "id": "589.7152877163654"
+  },
+  {
+    "items": [
+      { "id": "m3", "name": "Caesar Salad", "price": "7.99", "quantity": 5 },
+      {
+        "id": "m2",
+        "name": "Margherita Pizza",
+        "price": "12.99",
+        "quantity": 3
+      }
+    ],
+    "customer": {
+      "name": "Eze Ebuka jude",
+      "email": "ebukajudee302@gmail.com",
+      "street": "8 Goloba street Isolo",
+      "postal_code": "100001",
+      "city": "Lagos"
+    },
+    "id": "744.388389810379"
+  }
+]
